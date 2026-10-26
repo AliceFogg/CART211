@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+
+}
+
+nav {
+    margin-left: 50px;
+    margin-top: 50px;
+    width: 30%;
+    float: left;
+}
+
+.wrapper {
+    width: 60%;
+    float: right;
+    margin-top: 50px;
+    margin-right: 50px;
+
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+h1 {
+    text-align: right;
+}
+
+h2 {
+    text-align: right;
+    color: #999;
+
+}
+
+h3 {
+    color: #999;
+
+}
+
+.book {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+.book img {
+    width: 100%;
+}
+
+footer {
+    margin-top: 50px;
+    text-align: right;
+}
+
+@media (max-width:767px) {
+    nav {
+        margin: 0 auto;
+        margin-bottom: 50px;
+        width: 100%;
+        padding: 20px 0;
+        line-height: 10px;
+        position: relative;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        background: #000;
+        z-index: 1000;
+        color: white;
+        float: none;
+    }
+
+    nav a {
+        color: white;
+        display: inline-block;
+    }
+
+    .wrapper {
+        margin-top: 500px;
+        position: relative;
+        width: 90%;
+        margin: 0 auto;
+        float: none;
+        line-height: 150%;
+    }
+
+    .book {
+        grid-template-columns: auto auto;
+        gap: 16px;
+    }
+
+    .book figcaption {
+        font-size: smaller;
+    }
+
+    h1 {
+        color: red;
+    }
+
+}
