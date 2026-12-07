@@ -36,3 +36,7 @@ p {
 .current {
     color: darkgray !important;
 }
+
+img {
+    padding-top: 10%;
+}

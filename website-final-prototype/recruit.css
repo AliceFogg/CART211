@@ -40,15 +40,32 @@ figure {
     margin: 0 auto;
 }
 
-video {
-    width: 100%;
-    height: auto;
-    display: block;
-    margin: 0 auto;
+.recruit-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: start;
+    gap: 1rem;
 }
 
+.recruit-grid>img {
+    width: 40%;
+    height: auto;
+
+}
+
+.recruit-grid .video1 {
+    width: 100%;
+    height: auto;
+    display: inline-block;
+    margin: 0 auto;
+    align-self: auto;
+
+}
+
+
+
 #wrapper {
-    width: 90%;
+    width: 50%;
     margin: 0 auto;
 
 }

@@ -39,8 +39,8 @@ h2 {
 
 .box2col {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 30px;
+    grid-template-columns: 1fr;
+    gap: 1rem;
 }
 
 main img {
