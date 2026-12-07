@@ -36,33 +36,37 @@ main p {
 }
 
 figure {
-    width: 65%;
-    margin: 0 auto;
+    width: 100%;
+    margin: 0;
 }
 
 .recruit-grid {
     display: grid;
-    grid-template-columns: 1fr;
-    align-items: start;
-    gap: 1rem;
+    grid-template-columns: 35% 65%;
+    gap: 22px;
+
 }
 
 .recruit-grid>img {
-    width: 40%;
+    width: 100%;
     height: auto;
-
+    display: block;
+    object-fit: cover;
 }
 
 .recruit-grid .video1 {
     width: 100%;
     height: auto;
-    display: inline-block;
-    margin: 0 auto;
-    align-self: auto;
-
+    display: block;
+    object-fit: cover;
 }
 
-
+.recruit-grid video {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
 
 #wrapper {
     width: 50%;
@@ -101,4 +105,14 @@ figcaption {
     text-align: start;
     width: 100%;
     font-weight: 50;
+}
+
+@media (max-width: 700px) {
+    #wrapper {
+        width: 90%;
+    }
+
+    .recruit-grid {
+        grid-template-columns: 1fr;
+    }
 }
