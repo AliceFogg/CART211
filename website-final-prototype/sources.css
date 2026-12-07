@@ -1,0 +1,38 @@
+nav {
+    font-family: 'Franklin Libre', 'Arial Narrow', Arial, sans-serif, sans-serif;
+    text-align: right;
+    font-weight: lighter;
+}
+
+#wrapper {
+    width: min(90%, 900px);
+    margin: 0 auto;
+}
+
+
+
+main {
+    font-size: 1rem;
+    text-align: left;
+    font-family: 'Franklin Libre', 'Arial Narrow', Arial, sans-serif;
+
+
+}
+
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+main a {
+    color: rgb(92, 55, 194);
+}
+
+p {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.current {
+    color: darkgray !important;
+}
